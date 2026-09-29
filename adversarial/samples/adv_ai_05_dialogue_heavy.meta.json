@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_05_dialogue_heavy",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "dialogue",
+  "provenance": "Prompted GPT-4o to write fiction with extensive natural dialogue and realistic dialogue tags.",
+  "word_count": 94
+}

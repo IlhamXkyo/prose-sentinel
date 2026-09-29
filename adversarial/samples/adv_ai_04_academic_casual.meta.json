@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_04_academic_casual",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "academic",
+  "provenance": "Prompted Claude 3.5 Sonnet to emulate casual academic lecture style with varying cadence and pragmatic vocabulary.",
+  "word_count": 96
+}

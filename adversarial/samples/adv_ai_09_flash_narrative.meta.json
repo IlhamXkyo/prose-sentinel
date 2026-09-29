@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_09_flash_narrative",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "flash_narrative",
+  "provenance": "Prompted Claude 3.5 Sonnet to write rapid flash fiction with very short, staccato sentences.",
+  "word_count": 74
+}

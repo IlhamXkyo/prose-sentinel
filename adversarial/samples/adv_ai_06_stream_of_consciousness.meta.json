@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_06_stream_of_consciousness",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "stream_of_consciousness",
+  "provenance": "Prompted Gemini 1.5 Pro to write stream of consciousness interior monologue with jumpy thoughts.",
+  "word_count": 101
+}

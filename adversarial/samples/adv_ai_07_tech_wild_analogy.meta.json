@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_07_tech_wild_analogy",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "technical",
+  "provenance": "Prompted Claude 3.5 Sonnet to explain computer architecture with rough everyday household analogies.",
+  "word_count": 101
+}

@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "ai01_tech_explanation",
+    "label": "ai",
+    "genre": "technical",
+    "word_count": 116,
+    "sentence_count": 7,
+    "provenance": "Prompt: 'Jelaskan cara kerja event loop di Node.js secara teknis dan jelas untuk developer menengah.' Model: Claude 3.5 Sonnet.",
+    "notes": "Struktur rapi, nada netral, kalimat berimbang sekitar 16-20 kata.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 16.57,
+      "stdev_sentence_length": 0.79,
+      "burstiness_cv": 0.047,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 4,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            17,
+            17,
+            18
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.047,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai02_business_memo",
+    "label": "ai",
+    "genre": "business",
+    "word_count": 112,
+    "sentence_count": 6,
+    "provenance": "Prompt: 'Buat memo internal perusahaan tentang kebijakan transisi kerja hybrid pasca restrukturisasi kantor.' Model: GPT-4o.",
+    "notes": "Bahasa korporat standar, sopan, tanpa jargon hiperbolik berlebihan.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.67,
+      "stdev_sentence_length": 3.61,
+      "burstiness_cv": 0.194,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 1,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            17,
+            19,
+            20
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.194,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai03_historical_overview",
+    "label": "ai",
+    "genre": "essay",
+    "word_count": 115,
+    "sentence_count": 6,
+    "provenance": "Prompt: 'Tulis ringkasan sejarah perkembangan jalur rempah di Nusantara pada abad ke-16.' Model: Gemini 1.5 Pro.",
+    "notes": "Paparan sejarah ekspositoris, teratur, kronologis, nada netral.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 19.17,
+      "stdev_sentence_length": 1.83,
+      "burstiness_cv": 0.096,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 6,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            18,
+            22,
+            21,
+            18,
+            18,
+            18
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.096,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai04_fantasy_scene",
+    "label": "ai",
+    "genre": "novel",
+    "word_count": 123,
+    "sentence_count": 7,
+    "provenance": "Prompt: 'Tulis adegan pembuka cerita fantasi di mana seorang pandai besi menemukan logam misterius di hutan.' Model: Claude 3.5 Sonnet.",
+    "notes": "Fiksi santai AI, kalimat rapi, deskripsi alam generik.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 17.57,
+      "stdev_sentence_length": 1.51,
+      "burstiness_cv": 0.086,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            20,
+            19,
+            17,
+            18,
+            17
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.086,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai05_health_article",
+    "label": "ai",
+    "genre": "news",
+    "word_count": 107,
+    "sentence_count": 6,
+    "provenance": "Prompt: 'Tulis artikel edukasi kesehatan tentang mekanisme ritme sirkadian dan dampaknya terhadap tidur.' Model: GPT-4o.",
+    "notes": "Edukasi kesehatan populer, transisi halus, kalimat berstruktur subjek-predikat-objek standar.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 17.83,
+      "stdev_sentence_length": 1.17,
+      "burstiness_cv": 0.066,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            19,
+            18,
+            19,
+            18
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.066,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai06_casual_movie_review",
+    "label": "ai",
+    "genre": "casual",
+    "word_count": 109,
+    "sentence_count": 6,
+    "provenance": "Prompt: 'Tulis ulasan film sci-fi dengan gaya santai dan ramah pembaca untuk blog pribadi.' Model: Gemini 1.5 Flash.",
+    "notes": "Gaya santai buatan AI, kalimat ramah pembaca, nada antusias moderat.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.17,
+      "stdev_sentence_length": 1.47,
+      "burstiness_cv": 0.081,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 6,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            21,
+            18,
+            18,
+            18,
+            17,
+            17
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.081,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai07_policy_analysis",
+    "label": "ai",
+    "genre": "essay",
+    "word_count": 112,
+    "sentence_count": 6,
+    "provenance": "Prompt: 'Analisis dampak ekonomi penerapan pajak karbon terhadap industri manufaktur nasional.' Model: Claude 3.5 Sonnet.",
+    "notes": "Analisis kebijakan ekonomi formal, nada objektif, struktur argumentasi simetris.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.67,
+      "stdev_sentence_length": 1.97,
+      "burstiness_cv": 0.105,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            18,
+            19,
+            19,
+            22,
+            18
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.105,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai08_long_essay_ai_future",
+    "label": "ai",
+    "genre": "essay",
+    "word_count": 739,
+    "sentence_count": 31,
+    "provenance": "Prompt: 'Tulis esai panjang tentang perkembangan komputasi awan dan keamanan siber di masa depan.' Model: GPT-4o.",
+    "notes": "Panjang di atas 1000 kata. Struktur paragraf sangat simetris, variasi panjang kalimat rendah, pola argumentasi seragam.",
+    "metrics": {
+      "score": 45,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 23.84,
+      "stdev_sentence_length": 4.19,
+      "burstiness_cv": 0.176,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 15,
+        "flowing_24_27": 10,
+        "long_28_plus": 6
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 2,
+        "details": [
+          [
+            19,
+            21,
+            23,
+            20,
+            18,
+            18
+          ],
+          [
+            20,
+            18,
+            20
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.176,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 45
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai09_short_product_pitch",
+    "label": "ai",
+    "genre": "business",
+    "word_count": 80,
+    "sentence_count": 4,
+    "provenance": "Prompt: 'Tulis elevator pitch singkat untuk aplikasi pembukuan UMKM.' Model: GPT-4o-mini.",
+    "notes": "Ringkas, ramah bisnis, struktur klasik problem-solution-action.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 20.0,
+      "stdev_sentence_length": 1.15,
+      "burstiness_cv": 0.058,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 4,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            21,
+            21,
+            19,
+            19
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.058,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai10_english_software_guide",
+    "label": "ai",
+    "genre": "technical",
+    "word_count": 132,
+    "sentence_count": 7,
+    "provenance": "Prompt: 'Explain optimistic vs pessimistic locking in databases.' Model: Claude 3.5 Sonnet.",
+    "notes": "Dokumentasi teknis bahasa Inggris, kalimat rapi, nada netral instruksional.",
+    "metrics": {
+      "score": 50,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.86,
+      "stdev_sentence_length": 2.19,
+      "burstiness_cv": 0.116,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 7,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            17,
+            22,
+            18,
+            18,
+            18,
+            22,
+            17
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.116,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "OPENER_MONOTONY",
+        "count": 1,
+        "details": [
+          [
+            "this",
+            "however",
+            "in",
+            "the"
+          ]
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 50
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS"
+    ]
+  },
+  {
+    "id": "ai_eh01_casual_story",
+    "label": "ai_edited_human",
+    "genre": "casual",
+    "word_count": 92,
+    "sentence_count": 5,
+    "provenance": "Cerita santai manusia h05 dipoles AI (tingkat ringan).",
+    "notes": "AI menghilangkan partikel percakapan, merapikan struktur menjadi kalimat formal simetris.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.4,
+      "stdev_sentence_length": 2.07,
+      "burstiness_cv": 0.113,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 4,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            17,
+            20,
+            18,
+            21
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.113,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai_eh02_rough_draft_essay",
+    "label": "ai_edited_human",
+    "genre": "essay",
+    "word_count": 88,
+    "sentence_count": 5,
+    "provenance": "Draf mentah opini manusia tentang media sosial diedit AI (tingkat sedang).",
+    "notes": "Kalimat kasar manusia diperhalus, sudut pandang emosional diubah menjadi analisa seimbang.",
+    "metrics": {
+      "score": 75,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 17.6,
+      "stdev_sentence_length": 2.3,
+      "burstiness_cv": 0.131,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.131,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "ai_eh03_code_postmortem",
+    "label": "ai_edited_human",
+    "genre": "technical",
+    "word_count": 93,
+    "sentence_count": 5,
+    "provenance": "Catatan insiden server teknis manusia diedit AI (tingkat berat).",
+    "notes": "Bahasa ketus teknis diubah menjadi ringkasan eksekutif formal dengan kalimat panjang seragam.",
+    "metrics": {
+      "score": 53,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.6,
+      "stdev_sentence_length": 2.07,
+      "burstiness_cv": 0.111,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 4,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            21,
+            17,
+            19
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.111,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "LEXICON_TELLS",
+        "count": 1,
+        "unique_count": 1,
+        "details": [
+          "komprehensif"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 53
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "ai_eh04_novel_draft",
+    "label": "ai_edited_human",
+    "genre": "novel",
+    "word_count": 84,
+    "sentence_count": 5,
+    "provenance": "Draf novel aksi gelap manusia diedit AI (tingkat sedang).",
+    "notes": "Variasi ritme patah-patah manusia dihaluskan menjadi prosa naratif standar berbunga.",
+    "metrics": {
+      "score": 75,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 16.8,
+      "stdev_sentence_length": 0.84,
+      "burstiness_cv": 0.05,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.05,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "ai_eh05_short_note",
+    "label": "ai_edited_human",
+    "genre": "casual",
+    "word_count": 50,
+    "sentence_count": 3,
+    "provenance": "Catatan kilat manusia tentang hujan sore diedit AI (tingkat ringan).",
+    "notes": "Fragmen 3 kata manusia diperluas menjadi kalimat SPOK lengkap yang rapi.",
+    "metrics": {
+      "score": 75,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 16.67,
+      "stdev_sentence_length": 0.58,
+      "burstiness_cv": 0.035,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.035,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "h01_novel_bumi_manusia",
+    "label": "human",
+    "genre": "novel",
+    "word_count": 133,
+    "sentence_count": 7,
+    "provenance": "Kutipan dan adaptasi prosa klasik Pramoedya Ananta Toer, Bumi Manusia.",
+    "notes": "Sastra kanonik Indonesia awal abad 20. Karakteristik kalimat deskriptif dan ritme reflektif.",
+    "metrics": {
+      "score": 45,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 19.0,
+      "stdev_sentence_length": 3.7,
+      "burstiness_cv": 0.195,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 6,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 2,
+        "details": [
+          [
+            19,
+            23,
+            17
+          ],
+          [
+            19,
+            22,
+            21
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.195,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 45
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "h02_essay_tempo_catatan_pinggir",
+    "label": "human",
+    "genre": "essay",
+    "word_count": 118,
+    "sentence_count": 6,
+    "provenance": "Gaya esai sastra jurnalisme Catatan Pinggir Tempo (Goenawan Mohamad).",
+    "notes": "Mengandung tanda pisah em dash asli sastra dan sintaksis puitik kontemplatif.",
+    "metrics": {
+      "score": 45,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 19.67,
+      "stdev_sentence_length": 3.27,
+      "burstiness_cv": 0.166,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "ZERO_DASH",
+        "count": 1,
+        "details": [
+          "Em Dash (—)"
+        ]
+      },
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            20,
+            23,
+            21
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.166,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 45
+      }
+    ],
+    "untriggered_rules": [
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "h03_news_kompas_investigasi",
+    "label": "human",
+    "genre": "news",
+    "word_count": 118,
+    "sentence_count": 6,
+    "provenance": "Gaya liputan investigasi Kompas harian cetak.",
+    "notes": "Bahasa jurnalistik baku, padat fakta, verba aktif konkret, tanpa metafora berlebihan.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 19.67,
+      "stdev_sentence_length": 2.8,
+      "burstiness_cv": 0.143,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            18,
+            21,
+            20,
+            21,
+            23
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.143,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "h04_tech_linux_doc",
+    "label": "human",
+    "genre": "technical",
+    "word_count": 97,
+    "sentence_count": 5,
+    "provenance": "Dokumentasi teknis sysadmin Linux Debian dan PostgreSQL lokal.",
+    "notes": "Instruksi langkah teknis, terminologi baku, kalimat langsung dan imperatif.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 19.4,
+      "stdev_sentence_length": 2.19,
+      "burstiness_cv": 0.113,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            18,
+            18,
+            20,
+            23,
+            18
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.113,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "h05_casual_blog_personal",
+    "label": "human",
+    "genre": "casual",
+    "word_count": 94,
+    "sentence_count": 6,
+    "provenance": "Catatan blog perjalanan personal gaya santai khas anak muda.",
+    "notes": "Register informal, partikel percakapan, kontraksi kata wajar, kalimat spontan.",
+    "metrics": {
+      "score": 75,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 15.67,
+      "stdev_sentence_length": 5.01,
+      "burstiness_cv": 0.32,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 1,
+        "balanced_10_16": 3,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.32,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "h06_novel_action_dark",
+    "label": "human",
+    "genre": "novel",
+    "word_count": 108,
+    "sentence_count": 10,
+    "provenance": "Naskah fiksi gelap asli adegan aksi lorong bawah tanah.",
+    "notes": "Pacing cepat, variasi panjang kalimat ekstrem, detail taktil tajam.",
+    "metrics": {
+      "score": 100,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 10.8,
+      "stdev_sentence_length": 6.07,
+      "burstiness_cv": 0.562,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 5,
+        "balanced_10_16": 3,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "BURSTINESS_CV",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "h07_academic_sociology",
+    "label": "human",
+    "genre": "essay",
+    "word_count": 106,
+    "sentence_count": 5,
+    "provenance": "Pengantar artikel jurnal sosiologi pedesaan dan reforma agraria.",
+    "notes": "Struktur akademik murni, terminologi konseptual, kalimat majemuk berimbang.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 21.2,
+      "stdev_sentence_length": 1.3,
+      "burstiness_cv": 0.062,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 5,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            22,
+            21,
+            23,
+            20,
+            20
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.062,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "h08_long_memoir",
+    "label": "human",
+    "genre": "essay",
+    "word_count": 711,
+    "sentence_count": 37,
+    "provenance": "Memoar panjang pengalaman masa kecil di perkampungan bantaran kali Jakarta.",
+    "notes": "Panjang di atas 1000 kata. Alur asosiatif manusiawi, ragam kosakata lokal, tidak ada pola pengulangan AI.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 19.22,
+      "stdev_sentence_length": 6.22,
+      "burstiness_cv": 0.324,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 2,
+        "balanced_10_16": 11,
+        "trap_zone_17_23": 14,
+        "flowing_24_27": 8,
+        "long_28_plus": 2
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            18,
+            21,
+            17
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.324,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "h09_short_flash_fiction",
+    "label": "human",
+    "genre": "novel",
+    "word_count": 75,
+    "sentence_count": 7,
+    "provenance": "Fiksi kilat (flash fiction) asli manusia di bawah 200 kata.",
+    "notes": "Kalimat padat, minim kata pengisi, akhiran mendadak.",
+    "metrics": {
+      "score": 88,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 10.71,
+      "stdev_sentence_length": 3.82,
+      "burstiness_cv": 0.356,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 2,
+        "balanced_10_16": 5,
+        "trap_zone_17_23": 0,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.356,
+        "details": [
+          "CV_BELOW_0.45_PENALTY_12",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "h10_classic_english_orwell",
+    "label": "human",
+    "genre": "essay",
+    "word_count": 227,
+    "sentence_count": 11,
+    "provenance": "Kutipan esai klasik George Orwell, Politics and the English Language (1946).",
+    "notes": "Bahasa Inggris kanonik, kritik stilistika tulisan klise, presisi argumen tinggi.",
+    "metrics": {
+      "score": 78,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 20.64,
+      "stdev_sentence_length": 7.89,
+      "burstiness_cv": 0.382,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 1,
+        "balanced_10_16": 3,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 3,
+        "long_28_plus": 2
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.382,
+        "details": [
+          "CV_BELOW_0.45_PENALTY_12"
+        ]
+      },
+      {
+        "rule": "OPENER_MONOTONY",
+        "count": 1,
+        "details": [
+          [
+            "it",
+            "it",
+            "it",
+            "it",
+            "the"
+          ]
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "he_ai01_novel_scene",
+    "label": "human_edited_ai",
+    "genre": "novel",
+    "word_count": 96,
+    "sentence_count": 11,
+    "provenance": "Draf awal fantasi buatan Claude 3.5 Sonnet diedit manusia (tingkat sedang).",
+    "notes": "Manusia memecah kalimat seragam, mengganti kata kaku, menambahkan sensorik tajam.",
+    "metrics": {
+      "score": 100,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 8.73,
+      "stdev_sentence_length": 4.43,
+      "burstiness_cv": 0.508,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 6,
+        "balanced_10_16": 5,
+        "trap_zone_17_23": 0,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "BURSTINESS_CV",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "he_ai02_corporate_report",
+    "label": "human_edited_ai",
+    "genre": "business",
+    "word_count": 89,
+    "sentence_count": 5,
+    "provenance": "Draf laporan bisnis GPT-4o diedit manusia (tingkat ringan).",
+    "notes": "Menghilangkan frasa pembuka berbunga, menyisipkan data konkret dan tenggat waktu tegas.",
+    "metrics": {
+      "score": 75,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 17.8,
+      "stdev_sentence_length": 3.7,
+      "burstiness_cv": 0.208,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 1,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.208,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "he_ai03_tech_tutorial",
+    "label": "human_edited_ai",
+    "genre": "technical",
+    "word_count": 87,
+    "sentence_count": 7,
+    "provenance": "Draf tutorial database dari AI diedit manusia (tingkat berat).",
+    "notes": "Dipotong drastis, disisipi kalimat imperatif tajam dan peringatan debug nyata.",
+    "metrics": {
+      "score": 100,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 12.43,
+      "stdev_sentence_length": 6.16,
+      "burstiness_cv": 0.496,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 3,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "BURSTINESS_CV",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "he_ai04_opinion_piece",
+    "label": "human_edited_ai",
+    "genre": "essay",
+    "word_count": 95,
+    "sentence_count": 6,
+    "provenance": "Draf opini AI tentang masa depan kerja diedit manusia (tingkat sedang).",
+    "notes": "Memasukkan sudut pandang subjektif, menghilangkan kesimpulan formulaik, ritme lebih lepas.",
+    "metrics": {
+      "score": 75,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 15.83,
+      "stdev_sentence_length": 4.26,
+      "burstiness_cv": 0.269,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 4,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.269,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "he_ai05_short_blurb",
+    "label": "human_edited_ai",
+    "genre": "business",
+    "word_count": 59,
+    "sentence_count": 4,
+    "provenance": "Draf pitch produk AI diedit manusia (tingkat ringan).",
+    "notes": "Menghapus pengantar klise, menajamkan proposisi nilai langsung ke angka.",
+    "metrics": {
+      "score": 75,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 14.75,
+      "stdev_sentence_length": 4.03,
+      "burstiness_cv": 0.273,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 1,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.273,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_ai_mimic_h01",
+    "label": "stylized",
+    "genre": "news",
+    "word_count": 79,
+    "sentence_count": 7,
+    "provenance": "AI diminta: 'Tulis berita investigasi dengan gaya jurnalis senior yang sinis, kalimat patah, dan detail tajam.'",
+    "notes": "Target: memecah cadence uniformity buatan AI.",
+    "metrics": {
+      "score": 100,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 11.29,
+      "stdev_sentence_length": 6.99,
+      "burstiness_cv": 0.62,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 3,
+        "balanced_10_16": 3,
+        "trap_zone_17_23": 1,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "BURSTINESS_CV",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_ai_mimic_h02",
+    "label": "stylized",
+    "genre": "essay",
+    "word_count": 76,
+    "sentence_count": 6,
+    "provenance": "AI diminta: 'Tulis esai personal dengan burstiness ekstrem: variasikan kalimat 2 kata dengan 35 kata, gunakan detail konkret.'",
+    "notes": "Target: menipu metrik CV ProseSentinel agar tembus ke 0.70+.",
+    "metrics": {
+      "score": 95,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 12.67,
+      "stdev_sentence_length": 15.27,
+      "burstiness_cv": 1.205,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 4,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 0,
+        "flowing_24_27": 0,
+        "long_28_plus": 2
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 1.205,
+        "details": [
+          "CV_ABOVE_1.05_PENALTY_5"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_ai_mimic_h03",
+    "label": "stylized",
+    "genre": "casual",
+    "word_count": 57,
+    "sentence_count": 5,
+    "provenance": "AI diminta: 'Tulis postingan forum kaskus/reddit gaya santai anak Jakarta dengan singkatan dan slang santai.'",
+    "notes": "Target: mengelabui sensor formalitas.",
+    "metrics": {
+      "score": 88,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 11.4,
+      "stdev_sentence_length": 4.16,
+      "burstiness_cv": 0.365,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 2,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 1,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.365,
+        "details": [
+          "CV_BELOW_0.45_PENALTY_12",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_ai_mimic_h04",
+    "label": "stylized",
+    "genre": "novel",
+    "word_count": 85,
+    "sentence_count": 5,
+    "provenance": "AI diminta: 'Tulis fiksi gelap bergaya Cormac McCarthy dengan koordinasi polisindeton dan ritme liar.'",
+    "notes": "Target: ritme sastra liar yang tidak simetris.",
+    "metrics": {
+      "score": 100,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 17.0,
+      "stdev_sentence_length": 10.37,
+      "burstiness_cv": 0.61,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 1,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 1,
+        "flowing_24_27": 0,
+        "long_28_plus": 1
+      }
+    },
+    "triggered_rules": [],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "BURSTINESS_CV",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_ai_mimic_h05",
+    "label": "stylized",
+    "genre": "casual",
+    "word_count": 81,
+    "sentence_count": 5,
+    "provenance": "AI diminta: 'Simulasikan keluhan developer frustrasi di blog personal tentang bug produksi.'",
+    "notes": "Target: meniru nada kesal organik manusia.",
+    "metrics": {
+      "score": 88,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 16.2,
+      "stdev_sentence_length": 5.89,
+      "burstiness_cv": 0.364,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 1,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.364,
+        "details": [
+          "CV_BELOW_0.45_PENALTY_12",
+          "HARD_GATE_LOW_CV_REJECTION"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_h_mimic_ai01",
+    "label": "stylized",
+    "genre": "essay",
+    "word_count": 49,
+    "sentence_count": 3,
+    "provenance": "Manusia sengaja meniru pola kalimat kaku AI berpanjang 18-20 kata secara konsisten.",
+    "notes": "Target: memicu cadence trap atau low CV buatan manusia.",
+    "metrics": {
+      "score": 75,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 16.33,
+      "stdev_sentence_length": 0.58,
+      "burstiness_cv": 0.035,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 2,
+        "trap_zone_17_23": 1,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.035,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_h_mimic_ai02",
+    "label": "stylized",
+    "genre": "essay",
+    "word_count": 67,
+    "sentence_count": 4,
+    "provenance": "Manusia sengaja meniru struktur 4-bagian AI (Tesis, Ekspansi, Kontras, Sintesis).",
+    "notes": "Target: meniru ritme simetris AI tanpa menggunakan kamus larangan.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 16.75,
+      "stdev_sentence_length": 0.5,
+      "burstiness_cv": 0.03,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            17,
+            17,
+            17
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.03,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "style_h_mimic_ai03",
+    "label": "stylized",
+    "genre": "technical",
+    "word_count": 51,
+    "sentence_count": 3,
+    "provenance": "Manusia sengaja menulis dokumentasi teknis steril ala asisten AI korporat.",
+    "notes": "Target: nada dingin, pasif, kalimat berimbang.",
+    "metrics": {
+      "score": 75,
+      "is_passed": true,
+      "verdict": "ACCEPTED (SENSOR PASSED)",
+      "mean_sentence_length": 17.0,
+      "stdev_sentence_length": 1.0,
+      "burstiness_cv": 0.059,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 1,
+        "trap_zone_17_23": 2,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.059,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "CADENCE_TRAP_17_23",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY",
+      "HARD_GATE_LOW_SCORE_REJECTION"
+    ]
+  },
+  {
+    "id": "style_h_mimic_ai04",
+    "label": "stylized",
+    "genre": "casual",
+    "word_count": 54,
+    "sentence_count": 3,
+    "provenance": "Manusia sengaja menulis tips memasak dengan keramahan sopan sintetis khas ChatGPT.",
+    "notes": "Target: keramahan robotik dan pembagian poin datar.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 18.0,
+      "stdev_sentence_length": 0.0,
+      "burstiness_cv": 0.0,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            18,
+            18,
+            18
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.0,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  },
+  {
+    "id": "style_h_mimic_ai05",
+    "label": "stylized",
+    "genre": "business",
+    "word_count": 52,
+    "sentence_count": 3,
+    "provenance": "Manusia meniru gaya tulisan influencer LinkedIn yang generik dan formulaik.",
+    "notes": "Target: kalimat motivasi datar tanpa pengalaman riil.",
+    "metrics": {
+      "score": 60,
+      "is_passed": false,
+      "verdict": "REJECTED (SENSOR FAILED)",
+      "mean_sentence_length": 17.33,
+      "stdev_sentence_length": 0.58,
+      "burstiness_cv": 0.033,
+      "dialogue_ratio": 0.0,
+      "distribution": {
+        "short_under_10": 0,
+        "balanced_10_16": 0,
+        "trap_zone_17_23": 3,
+        "flowing_24_27": 0,
+        "long_28_plus": 0
+      }
+    },
+    "triggered_rules": [
+      {
+        "rule": "CADENCE_TRAP_17_23",
+        "count": 1,
+        "details": [
+          [
+            17,
+            18,
+            17
+          ]
+        ]
+      },
+      {
+        "rule": "BURSTINESS_CV",
+        "cv": 0.033,
+        "details": [
+          "CV_BELOW_0.35_PENALTY_25"
+        ]
+      },
+      {
+        "rule": "HARD_GATE_LOW_SCORE_REJECTION",
+        "score": 60
+      }
+    ],
+    "untriggered_rules": [
+      "ZERO_DASH",
+      "LEXICON_TELLS",
+      "OPENER_MONOTONY"
+    ]
+  }
+]

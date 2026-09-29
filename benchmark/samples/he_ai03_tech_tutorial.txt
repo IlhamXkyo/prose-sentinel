@@ -1,0 +1,7 @@
+Jangan jalankan perintah migrasi ini sebelum kamu membuat salinan cadangan database via pg_dump. 
+Koneksi aplikasi wajib diputus total. 
+Kalau kamu membiarkan traffic masuk saat kolom tabel diubah, antrean transaksi pasti terkunci dan server bakal kehabisan memori dalam lima menit. 
+Pastikan sisa disk di partisi var log masih lega minimal dua kali ukuran dump. 
+Jika proses perubahan tabel melebihi tiga puluh menit, bot telegram pemantau otomatis bakal membunyikan alarm ke ponsel tim sysadmin. 
+Cek hash checksum setelah script selesai. 
+Baru setelah itu kamu boleh menyalakan ulang service backend.

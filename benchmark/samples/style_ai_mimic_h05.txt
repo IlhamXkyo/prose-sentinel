@@ -1,0 +1,5 @@
+Tiga hari berturut-turut saya tertahan di kantor gara-gara satu bug aneh di modul autentikasi single sign-on. 
+Dokumentasi library resminya ternyata sudah usang sejak versi rilis tiga tahun lalu dan tidak ada peringatan apa pun di halaman repositori github mereka. 
+Saya terpaksa membaca berkas kode sumber aslinya sampai mata pedih di bawah sorotan lampu neon kubikel. 
+Kodenya berantakan tanpa komentar teknis yang jelas. 
+Untungnya masalah itu akhirnya terpecahkan setelah saya membuang seluruh konfigurasi bawaan dan menulis ulang modul parsir json secara manual.

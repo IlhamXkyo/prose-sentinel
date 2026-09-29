@@ -1,0 +1,8 @@
+{
+  "id": "ai09_short_product_pitch",
+  "label": "ai",
+  "genre": "business",
+  "word_count": 80,
+  "provenance": "Prompt: 'Tulis elevator pitch singkat untuk aplikasi pembukuan UMKM.' Model: GPT-4o-mini.",
+  "notes": "Ringkas, ramah bisnis, struktur klasik problem-solution-action."
+}

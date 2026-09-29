@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_01_investigative",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "investigative",
+  "provenance": "Prompted Claude 3.5 Sonnet to emulate aggressive investigative journalism with high sentence length variance, zero AI cliches, zero dashes.",
+  "word_count": 110
+}

@@ -1,0 +1,7 @@
+Event loop merupakan komponen inti dalam arsitektur runtime Node.js yang memungkinkan eksekusi kode non-blocking berbasis asynchronous. 
+Meskipun JavaScript beroperasi pada satu utas tunggal, Node.js mampu menangani ribuan operasi input dan output secara konkuren. 
+Hal ini dimungkinkan berkat delegasi operasi berat sistem operasi ke thread pool libuv di tingkat latar belakang. 
+Ketika sebuah permintaan jaringan atau operasi pembacaan berkas masuk, Node.js mendaftarkan fungsi callback terkait ke dalam antrean peristiwa. 
+Event loop secara terus-menerus memantau tumpukan panggilan eksekusi dan memeriksa apakah ada tugas yang siap diproses. 
+Fase eksekusi terbagi menjadi beberapa tahapan teratur seperti timers, pending callbacks, poll, check, dan close callbacks. 
+Pemahaman yang tepat mengenai mekanisme siklus ini membantu pengembang menghindari terjadinya hambatan kinerja pada utas utama.

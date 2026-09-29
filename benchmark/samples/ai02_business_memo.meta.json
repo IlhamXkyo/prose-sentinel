@@ -1,0 +1,8 @@
+{
+  "id": "ai02_business_memo",
+  "label": "ai",
+  "genre": "business",
+  "word_count": 112,
+  "provenance": "Prompt: 'Buat memo internal perusahaan tentang kebijakan transisi kerja hybrid pasca restrukturisasi kantor.' Model: GPT-4o.",
+  "notes": "Bahasa korporat standar, sopan, tanpa jargon hiperbolik berlebihan."
+}

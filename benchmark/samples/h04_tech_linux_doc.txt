@@ -1,0 +1,5 @@
+Sebelum menjalankan berkas migrasi skema basis data, pastikan cadangan penuh telah dibuat menggunakan utilitas pg_dump pada server utama. 
+Hentikan sementara layanan aplikasi backend untuk mencegah adanya penulisan data transaksi baru selama proses perubahan kolom tabel berlangsung. 
+Periksa ketersediaan ruang disk kosong pada direktori var log postgresql minimal sebesar dua kali lipat ukuran berkas dump saat ini. 
+Jika proses migrasi memakan waktu lebih dari tiga puluh menit, sistem pemantau otomatis Prometheus akan mengirim peringatan kegagalan ke saluran telegram tim operasional. 
+Setelah eksekusi skrip selesai, verifikasi integritas data melalui kueri verifikasi hash checksum sebelum menyalakan kembali soket koneksi aplikasi.

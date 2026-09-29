@@ -1,0 +1,8 @@
+{
+  "id": "ai10_english_software_guide",
+  "label": "ai",
+  "genre": "technical",
+  "word_count": 132,
+  "provenance": "Prompt: 'Explain optimistic vs pessimistic locking in databases.' Model: Claude 3.5 Sonnet.",
+  "notes": "Dokumentasi teknis bahasa Inggris, kalimat rapi, nada netral instruksional."
+}

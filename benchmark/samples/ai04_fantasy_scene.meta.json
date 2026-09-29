@@ -1,0 +1,8 @@
+{
+  "id": "ai04_fantasy_scene",
+  "label": "ai",
+  "genre": "novel",
+  "word_count": 123,
+  "provenance": "Prompt: 'Tulis adegan pembuka cerita fantasi di mana seorang pandai besi menemukan logam misterius di hutan.' Model: Claude 3.5 Sonnet.",
+  "notes": "Fiksi santai AI, kalimat rapi, deskripsi alam generik."
+}

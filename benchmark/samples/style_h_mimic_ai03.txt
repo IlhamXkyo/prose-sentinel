@@ -1,0 +1,3 @@
+Konfigurasi parameter batas koneksi jaringan pada peladen basis data harus disesuaikan dengan kapasitas memori fisik perangkat keras. 
+Pengaturan nilai ambang batas waktu yang terlalu singkat dapat menyebabkan pemutusan sesi kueri secara mendadak bagi pengguna aktif. 
+Administrator sistem disarankan melakukan pengujian performa secara bertahap sebelum menerapkan perubahan setelan ke lingkungan produksi utama.

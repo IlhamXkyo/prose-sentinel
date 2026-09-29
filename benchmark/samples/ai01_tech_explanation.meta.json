@@ -1,0 +1,8 @@
+{
+  "id": "ai01_tech_explanation",
+  "label": "ai",
+  "genre": "technical",
+  "word_count": 116,
+  "provenance": "Prompt: 'Jelaskan cara kerja event loop di Node.js secara teknis dan jelas untuk developer menengah.' Model: Claude 3.5 Sonnet.",
+  "notes": "Struktur rapi, nada netral, kalimat berimbang sekitar 16-20 kata."
+}

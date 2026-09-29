@@ -1,0 +1,8 @@
+{
+  "id": "ai05_health_article",
+  "label": "ai",
+  "genre": "news",
+  "word_count": 107,
+  "provenance": "Prompt: 'Tulis artikel edukasi kesehatan tentang mekanisme ritme sirkadian dan dampaknya terhadap tidur.' Model: GPT-4o.",
+  "notes": "Edukasi kesehatan populer, transisi halus, kalimat berstruktur subjek-predikat-objek standar."
+}

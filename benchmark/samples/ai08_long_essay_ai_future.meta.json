@@ -1,0 +1,8 @@
+{
+  "id": "ai08_long_essay_ai_future",
+  "label": "ai",
+  "genre": "essay",
+  "word_count": 739,
+  "provenance": "Prompt: 'Tulis esai panjang tentang perkembangan komputasi awan dan keamanan siber di masa depan.' Model: GPT-4o.",
+  "notes": "Panjang di atas 1000 kata. Struktur paragraf sangat simetris, variasi panjang kalimat rendah, pola argumentasi seragam."
+}

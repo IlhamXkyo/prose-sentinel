@@ -1,0 +1,5 @@
+Insiden kegagalan antrean pesan yang terjadi pada peladen produksi disebabkan oleh beban transaksi kueri yang tidak memiliki indeks pendukung yang memadai. 
+Kondisi tersebut menyebabkan penggunaan memori sistem meningkat secara drastis hingga mencapai batas maksimal kapasitas operasional perangkat keras. 
+Tim teknis telah melakukan mitigasi darurat melalui penyesuaian parameter waktu tunggu koneksi serta penambahan indeks pada tabel transaksi terkait. 
+Langkah perbaikan tersebut berhasil memulihkan ketersediaan layanan secara penuh tanpa menimbulkan dampak kehilangan data transaksi nasabah. 
+Pihak manajemen merekomendasikan peninjauan ulang seluruh kueri basis data secara komprehensif guna mencegah terjadinya insiden operasional serupa di masa mendatang.

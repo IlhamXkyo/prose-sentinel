@@ -1,0 +1,10 @@
+{
+  "id": "gen_news_01",
+  "genre": "news",
+  "source": "Laporan Investigasi Lingkungan Aliran Sungai Citarum",
+  "author": "Jurnalis Independen",
+  "year": 2023,
+  "word_count": 158,
+  "verified_human": true,
+  "notes": "Authentic external human prose from published literature, verified news, personal essay, or academic paper."
+}

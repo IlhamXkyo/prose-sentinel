@@ -1,0 +1,4 @@
+Pemerintah daerah bersama seluruh jajaran dinas terkait berupaya keras menyusun rencana kerja terpadu guna memperbaiki sistem saluran pembuangan air limbah industri di kawasan bantaran sungai.
+Selain itu para pengusaha pabrik tekstil diwajibkan membangun instalasi pengolahan limbah mandiri agar tidak mencemari lingkungan pemukiman warga desa yang berada di sepanjang aliran sungai tersebut.
+Oleh karena itu tim pengawas lingkungan hidup akan melakukan inspeksi mendadak secara berkala setiap dua pekan sekali untuk memastikan baku mutu air limbah tetap terjaga sesuai ketentuan hukum.
+Dalam rangka menjamin kepatuhan seluruh pihak yang terlibat sanksi administratif berupa pencabutan izin operasional sementara akan dijatuhkan kepada perusahaan yang terbukti membuang limbah berbahaya tanpa izin resmi.

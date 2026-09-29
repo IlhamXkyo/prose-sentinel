@@ -1,0 +1,7 @@
+{
+  "id": "adv_h_07_repetitive_openers_legal",
+  "cohort": "HUMAN_MIMIC_AI",
+  "genre": "legal",
+  "provenance": "Authored by human: legal contract clause with highly repetitive syntactic openers.",
+  "word_count": 76
+}

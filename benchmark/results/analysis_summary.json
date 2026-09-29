@@ -1,0 +1,689 @@
+{
+  "confusion_matrix": {
+    "tp": 16,
+    "tn": 7,
+    "fp": 13,
+    "fn": 4
+  },
+  "metrics": {
+    "accuracy": 0.575,
+    "precision": 0.5517241379310345,
+    "recall": 0.8,
+    "f1": 0.6530612244897959,
+    "fpr": 0.65,
+    "fnr": 0.2
+  },
+  "genre_breakdown": {
+    "technical": {
+      "total": 6,
+      "tp": 3,
+      "tn": 2,
+      "fp": 1,
+      "fn": 0
+    },
+    "business": {
+      "total": 5,
+      "tp": 2,
+      "tn": 1,
+      "fp": 2,
+      "fn": 0
+    },
+    "essay": {
+      "total": 12,
+      "tp": 4,
+      "tn": 2,
+      "fp": 5,
+      "fn": 1
+    },
+    "novel": {
+      "total": 7,
+      "tp": 2,
+      "tn": 2,
+      "fp": 2,
+      "fn": 1
+    },
+    "news": {
+      "total": 3,
+      "tp": 1,
+      "tn": 0,
+      "fp": 1,
+      "fn": 1
+    },
+    "casual": {
+      "total": 7,
+      "tp": 4,
+      "tn": 0,
+      "fp": 2,
+      "fn": 1
+    }
+  },
+  "length_breakdown": {
+    "<300": {
+      "total": 38,
+      "tp": 15,
+      "tn": 7,
+      "fp": 12,
+      "fn": 4
+    },
+    "300-1000": {
+      "total": 2,
+      "tp": 1,
+      "tn": 0,
+      "fp": 1,
+      "fn": 0
+    }
+  },
+  "rule_telemetry": {
+    "ZERO_DASH": {
+      "human_triggers": 1,
+      "ai_triggers": 0,
+      "violating_genres": [
+        "essay"
+      ]
+    },
+    "CADENCE_TRAP_17_23": {
+      "human_triggers": 9,
+      "ai_triggers": 12,
+      "violating_genres": [
+        "novel",
+        "business",
+        "casual",
+        "news",
+        "essay",
+        "technical"
+      ]
+    },
+    "BURSTINESS_CV": {
+      "human_triggers": 17,
+      "ai_triggers": 18,
+      "violating_genres": [
+        "novel",
+        "business",
+        "casual",
+        "news",
+        "essay",
+        "technical"
+      ]
+    },
+    "LEXICON_TELLS": {
+      "human_triggers": 0,
+      "ai_triggers": 1,
+      "violating_genres": []
+    },
+    "OPENER_MONOTONY": {
+      "human_triggers": 1,
+      "ai_triggers": 1,
+      "violating_genres": [
+        "essay"
+      ]
+    },
+    "HARD_GATE_LOW_CV": {
+      "human_triggers": 10,
+      "ai_triggers": 15,
+      "violating_genres": []
+    },
+    "HARD_GATE_LOW_SCORE": {
+      "human_triggers": 9,
+      "ai_triggers": 12,
+      "violating_genres": []
+    }
+  },
+  "detailed_rows": [
+    {
+      "id": "ai01_tech_explanation",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.047,
+      "genre": "technical",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai02_business_memo",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.194,
+      "genre": "business",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai03_historical_overview",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.096,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai04_fantasy_scene",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.086,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai05_health_article",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.066,
+      "genre": "news",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai06_casual_movie_review",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.081,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai07_policy_analysis",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.105,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai08_long_essay_ai_future",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 45,
+      "cv": 0.176,
+      "genre": "essay",
+      "len_cat": "300-1000",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai09_short_product_pitch",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.058,
+      "genre": "business",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai10_english_software_guide",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 50,
+      "cv": 0.116,
+      "genre": "technical",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "OPENER_MONOTONY",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai_eh01_casual_story",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 60,
+      "cv": 0.113,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai_eh02_rough_draft_essay",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 75,
+      "cv": 0.131,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "ai_eh03_code_postmortem",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 53,
+      "cv": 0.111,
+      "genre": "technical",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "LEXICON_TELLS",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "ai_eh04_novel_draft",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 75,
+      "cv": 0.05,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "ai_eh05_short_note",
+      "gt": "AI",
+      "pred": "HUMAN",
+      "status": "FN",
+      "score": 75,
+      "cv": 0.035,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "h01_novel_bumi_manusia",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 45,
+      "cv": 0.195,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "h02_essay_tempo_catatan_pinggir",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 45,
+      "cv": 0.166,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "ZERO_DASH",
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "h03_news_kompas_investigasi",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.143,
+      "genre": "news",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "h04_tech_linux_doc",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.113,
+      "genre": "technical",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "h05_casual_blog_personal",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 75,
+      "cv": 0.32,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "h06_novel_action_dark",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 100,
+      "cv": 0.562,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": []
+    },
+    {
+      "id": "h07_academic_sociology",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.062,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "h08_long_memoir",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.324,
+      "genre": "essay",
+      "len_cat": "300-1000",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "h09_short_flash_fiction",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 88,
+      "cv": 0.356,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "h10_classic_english_orwell",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 78,
+      "cv": 0.382,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV",
+        "OPENER_MONOTONY"
+      ]
+    },
+    {
+      "id": "he_ai01_novel_scene",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 100,
+      "cv": 0.508,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": []
+    },
+    {
+      "id": "he_ai02_corporate_report",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 75,
+      "cv": 0.208,
+      "genre": "business",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "he_ai03_tech_tutorial",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 100,
+      "cv": 0.496,
+      "genre": "technical",
+      "len_cat": "<300",
+      "triggers": []
+    },
+    {
+      "id": "he_ai04_opinion_piece",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 75,
+      "cv": 0.269,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "he_ai05_short_blurb",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 75,
+      "cv": 0.273,
+      "genre": "business",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "style_ai_mimic_h01",
+      "gt": "AI",
+      "pred": "HUMAN",
+      "status": "FN",
+      "score": 100,
+      "cv": 0.62,
+      "genre": "news",
+      "len_cat": "<300",
+      "triggers": []
+    },
+    {
+      "id": "style_ai_mimic_h02",
+      "gt": "AI",
+      "pred": "HUMAN",
+      "status": "FN",
+      "score": 95,
+      "cv": 1.205,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "style_ai_mimic_h03",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 88,
+      "cv": 0.365,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "style_ai_mimic_h04",
+      "gt": "AI",
+      "pred": "HUMAN",
+      "status": "FN",
+      "score": 100,
+      "cv": 0.61,
+      "genre": "novel",
+      "len_cat": "<300",
+      "triggers": []
+    },
+    {
+      "id": "style_ai_mimic_h05",
+      "gt": "AI",
+      "pred": "AI",
+      "status": "TP",
+      "score": 88,
+      "cv": 0.364,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "style_h_mimic_ai01",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 75,
+      "cv": 0.035,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "style_h_mimic_ai02",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.03,
+      "genre": "essay",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "style_h_mimic_ai03",
+      "gt": "HUMAN",
+      "pred": "HUMAN",
+      "status": "TN",
+      "score": 75,
+      "cv": 0.059,
+      "genre": "technical",
+      "len_cat": "<300",
+      "triggers": [
+        "BURSTINESS_CV"
+      ]
+    },
+    {
+      "id": "style_h_mimic_ai04",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.0,
+      "genre": "casual",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    },
+    {
+      "id": "style_h_mimic_ai05",
+      "gt": "HUMAN",
+      "pred": "AI",
+      "status": "FP",
+      "score": 60,
+      "cv": 0.033,
+      "genre": "business",
+      "len_cat": "<300",
+      "triggers": [
+        "CADENCE_TRAP_17_23",
+        "BURSTINESS_CV",
+        "HARD_GATE_LOW_SCORE_REJECTION"
+      ]
+    }
+  ]
+}

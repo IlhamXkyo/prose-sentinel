@@ -1,0 +1,8 @@
+{
+  "id": "ai06_casual_movie_review",
+  "label": "ai",
+  "genre": "casual",
+  "word_count": 109,
+  "provenance": "Prompt: 'Tulis ulasan film sci-fi dengan gaya santai dan ramah pembaca untuk blog pribadi.' Model: Gemini 1.5 Flash.",
+  "notes": "Gaya santai buatan AI, kalimat ramah pembaca, nada antusias moderat."
+}

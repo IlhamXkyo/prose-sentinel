@@ -1,0 +1,705 @@
+{
+  "dataset_metadata": {
+    "total_samples": 40,
+    "core_cohort_n": 20,
+    "hybrid_cohort_n": 10,
+    "adversarial_cohort_n": 10,
+    "sample_change_pct_impact": 5.0
+  },
+  "baselines_reference": {
+    "majority_class_baseline_accuracy": 50.0,
+    "random_guess_baseline_accuracy": 50.0
+  },
+  "core_cohort_comparison": {
+    "baseline": {
+      "tp": 10,
+      "tn": 2,
+      "fp": 8,
+      "fn": 0,
+      "accuracy": 60.0,
+      "false_positive_rate": 80.0,
+      "false_negative_rate": 0.0,
+      "precision": 55.56,
+      "recall": 100.0,
+      "f1_score": 71.43
+    },
+    "phase6": {
+      "tp": 2,
+      "tn": 10,
+      "fp": 0,
+      "fn": 8,
+      "accuracy": 60.0,
+      "accuracy_95_ci": [
+        38.7,
+        78.1
+      ],
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 80.0,
+      "precision": 100.0,
+      "recall": 20.0,
+      "f1_score": 33.33
+    }
+  },
+  "hybrid_cohort_distribution": {
+    "human_edited_ai": {
+      "count": 5,
+      "mean_score": 94.8,
+      "scores": [
+        100,
+        85,
+        100,
+        89,
+        100
+      ]
+    },
+    "ai_edited_human": {
+      "count": 5,
+      "mean_score": 85.8,
+      "scores": [
+        95,
+        85,
+        74,
+        85,
+        90
+      ]
+    }
+  },
+  "adversarial_cohort_distribution": {
+    "human_mimic_ai": {
+      "count": 5,
+      "mean_score": 89.0,
+      "scores": [
+        90,
+        85,
+        90,
+        90,
+        90
+      ]
+    },
+    "ai_mimic_human": {
+      "count": 5,
+      "mean_score": 99.8,
+      "scores": [
+        100,
+        99,
+        100,
+        100,
+        100
+      ]
+    }
+  },
+  "failure_analysis": [
+    {
+      "id": "ai01_tech_explanation",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 70,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.05 < 0.30, penalti: -15)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai02_business_memo",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 89,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.19 < 0.30, penalti: -6)",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai03_historical_overview",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 73,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.10 < 0.30, penalti: -12)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai04_fantasy_scene",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 73,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.09 < 0.30, penalti: -12)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai05_health_article",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 71,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.07 < 0.30, penalti: -14)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai06_casual_movie_review",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 72,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.08 < 0.30, penalti: -13)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai07_policy_analysis",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 74,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.10 < 0.30, penalti: -11)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai08_long_essay_ai_future",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 45,
+      "phase6_score": 68,
+      "confidence": "HIGH",
+      "baseline_passed": false,
+      "phase6_passed": false,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.18 < 0.30, penalti: -7)",
+        "Simetri ritme kaku: 2 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "ai09_short_product_pitch",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 60,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": false,
+      "likely_reason": "False Negative: AI produced natural variation without symmetry traps or tells"
+    },
+    {
+      "id": "ai10_english_software_guide",
+      "cohort": "CORE",
+      "label": "ai",
+      "baseline_score": 50,
+      "phase6_score": 66,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": false,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.12 < 0.30, penalti: -11)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)",
+        "Monotoni pembuka kalimat: 1 paragraf dengan >= 40% kata awal seragam"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "ai_eh01_casual_story",
+      "cohort": "HYBRID",
+      "label": "ai_edited_human",
+      "baseline_score": 60,
+      "phase6_score": 95,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "ai_eh02_rough_draft_essay",
+      "cohort": "HYBRID",
+      "label": "ai_edited_human",
+      "baseline_score": 75,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "ai_eh03_code_postmortem",
+      "cohort": "HYBRID",
+      "label": "ai_edited_human",
+      "baseline_score": 53,
+      "phase6_score": 74,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)",
+        "Kepadatan leksikon formulaik: 1 temuan (5.4 per 500 kata)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "ai_eh04_novel_draft",
+      "cohort": "HYBRID",
+      "label": "ai_edited_human",
+      "baseline_score": 75,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "ai_eh05_short_note",
+      "cohort": "HYBRID",
+      "label": "ai_edited_human",
+      "baseline_score": 75,
+      "phase6_score": 90,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "h01_novel_bumi_manusia",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 45,
+      "phase6_score": 94,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.20 < 0.30, penalti: -6)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h02_essay_tempo_catatan_pinggir",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 45,
+      "phase6_score": 92,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.17 < 0.30, penalti: -8)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h03_news_kompas_investigasi",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 60,
+      "phase6_score": 76,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.14 < 0.30, penalti: -9)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h04_tech_linux_doc",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 60,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h05_casual_blog_personal",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 75,
+      "phase6_score": 90,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h06_novel_action_dark",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 100,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h07_academic_sociology",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 60,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h08_long_memoir",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 60,
+      "phase6_score": 85,
+      "confidence": "HIGH",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h09_short_flash_fiction",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 88,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "h10_classic_english_orwell",
+      "cohort": "CORE",
+      "label": "human",
+      "baseline_score": 78,
+      "phase6_score": 92,
+      "confidence": "MEDIUM",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [
+        "Monotoni pembuka kalimat: 1 paragraf dengan >= 40% kata awal seragam"
+      ],
+      "correct_in_core": true,
+      "likely_reason": "Concordant"
+    },
+    {
+      "id": "he_ai01_novel_scene",
+      "cohort": "HYBRID",
+      "label": "human_edited_ai",
+      "baseline_score": 100,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "he_ai02_corporate_report",
+      "cohort": "HYBRID",
+      "label": "human_edited_ai",
+      "baseline_score": 75,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "he_ai03_tech_tutorial",
+      "cohort": "HYBRID",
+      "label": "human_edited_ai",
+      "baseline_score": 100,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "he_ai04_opinion_piece",
+      "cohort": "HYBRID",
+      "label": "human_edited_ai",
+      "baseline_score": 75,
+      "phase6_score": 89,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Variasi panjang kalimat rendah (CV: 0.27 < 0.30, penalti: -1)",
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "he_ai05_short_blurb",
+      "cohort": "HYBRID",
+      "label": "human_edited_ai",
+      "baseline_score": 75,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_ai_mimic_h01",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 100,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_ai_mimic_h02",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 95,
+      "phase6_score": 99,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [
+        "Fluktuasi ritme bimodal ekstrem (CV: 1.21 > 1.15, penalti: -1)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_ai_mimic_h03",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 88,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_ai_mimic_h04",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 100,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_ai_mimic_h05",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 88,
+      "phase6_score": 100,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_h_mimic_ai01",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 75,
+      "phase6_score": 90,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_h_mimic_ai02",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 60,
+      "phase6_score": 85,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata",
+        "Keseragaman kalimat panjang: 1 runtutan kalimat berpanjang seragam (>= 4 kalimat)"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_h_mimic_ai03",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 75,
+      "phase6_score": 90,
+      "confidence": "LOW",
+      "baseline_passed": true,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_h_mimic_ai04",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 60,
+      "phase6_score": 90,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    },
+    {
+      "id": "style_h_mimic_ai05",
+      "cohort": "ADVERSARIAL",
+      "label": "stylized",
+      "baseline_score": 60,
+      "phase6_score": 90,
+      "confidence": "LOW",
+      "baseline_passed": false,
+      "phase6_passed": true,
+      "anomalies": [
+        "Simetri ritme kaku: 1 runtutan kalimat dengan selisih panjang <= 2 kata"
+      ],
+      "correct_in_core": null,
+      "likely_reason": "Non-binary cohort (Hybrid or Adversarial)"
+    }
+  ]
+}

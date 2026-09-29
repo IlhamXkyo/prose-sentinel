@@ -1,0 +1,7 @@
+Concurrency control in relational database management systems relies heavily on locking strategies to preserve transaction isolation levels. 
+Pessimistic locking prevents data conflicts by placing an exclusive lock on the selected table rows as soon as an application reads them. 
+This approach is particularly suitable for environments with high data contention where concurrent updates frequently target identical records. 
+However, holding database locks for extended durations can degrade overall system throughput and increase the likelihood of deadlocks. 
+In contrast, optimistic locking allows concurrent transactions to read and update records without acquiring explicit database locks upfront. 
+The system detects conflicting modifications at commit time by comparing an internal version counter or a timestamp column on the target row. 
+Applications should adopt optimistic locking when update collisions occur infrequently and read operations heavily dominate the workload.

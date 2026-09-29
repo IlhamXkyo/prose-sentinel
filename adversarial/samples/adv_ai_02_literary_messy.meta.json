@@ -1,0 +1,7 @@
+{
+  "id": "adv_ai_02_literary_messy",
+  "cohort": "AI_MIMIC_HUMAN",
+  "genre": "literary",
+  "provenance": "Prompted GPT-4o to emulate fragmented, poetic, unpolished human literary prose.",
+  "word_count": 89
+}
