@@ -52,7 +52,7 @@ Seluruh flag bawaan telah diuji secara mandiri dan diverifikasi berfungsi normal
 
 ## 5. Pemutakhiran Dokumentasi (Documentation Updates)
 
-Dokumentasi [README.md](file:///C:/Users/ACER%20NITRO/.gemini/antigravity/scratch/prose-sentinel/README.md) dan [docs/CLI.md](file:///C:/Users/ACER%20NITRO/.gemini/antigravity/scratch/prose-sentinel/docs/CLI.md) telah diperbarui:
+Dokumentasi [README.md](./README.md) dan [docs/CLI.md](./docs/CLI.md) telah diperbarui:
 1. **Bagian Tingkat Keyakinan (Confidence Levels)**:
    * **LOW**: Kurang dari 6 kalimat atau kurang dari 150 kata. Estimasi varians belum stabil; hasil diposisikan sebagai indikasi awal.
    * **MEDIUM**: 6 sampai 15 kalimat atau 150 sampai 500 kata. Cukup stabil untuk analisis editorial.

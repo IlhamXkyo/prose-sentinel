@@ -13,7 +13,7 @@ Plugin terpasang secara global di direktori konfigurasi pengguna (`~/.gemini/con
 Plugin dibangun dengan struktur standar deklaratif Antigravity:
 
 ```text
-C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\
+%USERPROFILE%\.gemini\config\plugins\sentinel\
 ├── plugin.json
 ├── rules/
 │   └── AGENTS.md
@@ -92,9 +92,9 @@ Seluruh 41 unit tests di repositori inti `tests/` tetap berjalan hijau dan lolos
 
 ## 9. Berkas yang Dibuat dan Diubah (Files Changed)
 
-1. `C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\plugin.json` (berkas baru)
-2. `C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\rules\AGENTS.md` (berkas baru)
-3. `C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\skills\sentinel\SKILL.md` (berkas baru)
+1. `%USERPROFILE%\.gemini\config\plugins\sentinel\plugin.json` (berkas baru)
+2. `%USERPROFILE%\.gemini\config\plugins\sentinel\rules\AGENTS.md` (berkas baru)
+3. `%USERPROFILE%\.gemini\config\plugins\sentinel\skills\sentinel\SKILL.md` (berkas baru)
 4. `PLUGIN_README.md` (dokumentasi panduan pemasangan dan pemecahan masalah)
 5. `PHASE9B_REPORT.md` (laporan sintesis penyelesaian Fase 9B)
 

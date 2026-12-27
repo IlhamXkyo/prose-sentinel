@@ -106,7 +106,7 @@ Field `style_naturalness_score`, `is_passed`, `score`, dan `authenticity_score` 
 
 ## 4. Pembaruan SKILL.md
 
-File `C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\skills\sentinel\SKILL.md` telah disesuaikan:
+File `%USERPROFILE%\.gemini\config\plugins\sentinel\skills\sentinel\SKILL.md` telah disesuaikan:
 - Menghapus contoh format skor (`Score: X/100`).
 - Menyajikan petunjuk presentasi berbasis metrik deskriptif.
 - Menjelaskan cara interpretasi kategori CV dan tingkat keyakinan.
@@ -116,7 +116,7 @@ File `C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\skills\sentinel\SKILL.
 
 ## 5. Pembaruan AGENTS.md
 
-File `C:\Users\ACER NITRO\.gemini\config\plugins\sentinel\rules\AGENTS.md` telah disesuaikan:
+File `%USERPROFILE%\.gemini\config\plugins\sentinel\rules\AGENTS.md` telah disesuaikan:
 - Menghapus aturan interpretasi skor.
 - Menambahkan aturan ketat: agen dilarang membuat klaim kelulusan atau menghakimi mutu seni tulisan.
 - Menetapkan instruksi penyajian metrik deskriptif secara ringkas.

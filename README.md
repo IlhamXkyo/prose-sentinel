@@ -20,7 +20,7 @@ ProseSentinel dirancang untuk membantu penulis dan penyunting naskah memahami va
 * **BUKAN Penentu Asal-Usul Kepengarangan (Provenance Engine)**: Alat ini tidak melacak hak cipta atau penulis asli.
 * **BUKAN Alat Penilaian atau Pemberi Nilai (No Scoring)**: Alat ini tidak memberi nilai lulus atau gagal. Seluruh keluaran murni berupa metrik deskriptif dan deteksi pola stilometri.
 
-Dokumentasi resmi batasan etika: lihat [DEFINITION.md](file:///C:/Users/ACER%20NITRO/.gemini/antigravity/scratch/prose-sentinel/DEFINITION.md).
+Dokumentasi resmi batasan etika: lihat [DEFINITION.md](./DEFINITION.md).
 
 ---
 
@@ -41,7 +41,7 @@ Untuk teks berukuran di bawah 500 kata, hasil analisis harus selalu diposisikan 
 ProseSentinel murni berbasis pustaka standar Python (tanpa dependensi pihak ketiga). Membutuhkan Python 3.10 atau versi yang lebih baru.
 
 ```bash
-git clone https://github.com/example/prose-sentinel.git
+git clone https://github.com/IlhamXkyo/prose-sentinel.git
 cd prose-sentinel
 pip install -e .
 ```

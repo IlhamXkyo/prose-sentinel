@@ -33,7 +33,7 @@ class TestProseCLI(unittest.TestCase):
             self.sample_good.unlink()
 
     def test_cli_audit_json(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_bad), "--json", "--no-color"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_bad), "--json", "--no-color"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertIn('"burstiness_cv"', proc.stdout.lower())
@@ -41,7 +41,7 @@ class TestProseCLI(unittest.TestCase):
         self.assertNotIn('"is_passed"', proc.stdout.lower())
 
     def test_cli_terminal_descriptive_metrics(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_good), "--no-color"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_good), "--no-color"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertIn("File:", proc.stdout)
@@ -56,7 +56,7 @@ class TestProseCLI(unittest.TestCase):
 
     def test_cli_fix_mode(self):
         fixed_out = self.scratch_dir / "tests" / "sample_repaired.txt"
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_bad), "--fix", "-o", str(fixed_out), "--no-color"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_bad), "--fix", "-o", str(fixed_out), "--no-color"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertTrue(fixed_out.exists())
@@ -66,7 +66,7 @@ class TestProseCLI(unittest.TestCase):
             fixed_out.unlink()
 
     def test_cli_quiet_mode(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_good), "-q"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_good), "-q"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertNotIn("/100", proc.stdout)
@@ -76,7 +76,7 @@ class TestProseCLI(unittest.TestCase):
         self.assertEqual(len(proc.stdout.strip().splitlines()), 1)
 
     def test_cli_batch_progress_stderr(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_bad), str(self.sample_good)]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_bad), str(self.sample_good)]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertIn("Analyzing 2 files...", proc.stderr)
@@ -85,7 +85,7 @@ class TestProseCLI(unittest.TestCase):
         self.assertIn("Done: 2/2", proc.stderr)
 
     def test_cli_batch_progress_suppressed_by_quiet(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_bad), str(self.sample_good), "-q"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_bad), str(self.sample_good), "-q"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertNotIn("Analyzing", proc.stderr)
@@ -94,20 +94,20 @@ class TestProseCLI(unittest.TestCase):
         self.assertEqual(len(lines), 2)
 
     def test_cli_batch_progress_suppressed_by_json(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_bad), str(self.sample_good), "--json"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_bad), str(self.sample_good), "--json"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertNotIn("Analyzing", proc.stderr)
         self.assertNotIn("Done:", proc.stderr)
 
     def test_cli_no_color_flag(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_good), "--no-color"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_good), "--no-color"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertNotIn("\x1b[", proc.stdout)
 
     def test_cli_fix_stdout_flag(self):
-        cmd = [sys.executable, str(self.cli_py), str(self.sample_bad), "--fix", "--stdout"]
+        cmd = [sys.executable, "-m", "sentinel", str(self.sample_bad), "--fix", "--stdout"]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0)
         self.assertNotIn("\u2014", proc.stdout)

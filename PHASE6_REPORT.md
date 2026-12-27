@@ -4,9 +4,9 @@ Tanggal Rilis: September 2026
 Status Arsitektur: **Refactored: Style & Anomaly Analyzer + Editorial Linter**  
 Status Validasi: **Tervalidasi sebagai Linter Gaya & Anomali Ritme. TIDAK untuk Klaim Provenance/Deteksi AI Mutlak.**  
 Dataset Evaluasi: `benchmark/samples/` (40 sampel tetap, tidak diubah)  
-Berkas Data Baseline: [benchmark/results/baseline.json](file:///C:/Users/ACER%20NITRO/.gemini/antigravity/scratch/prose-sentinel/benchmark/results/baseline.json)  
-Berkas Data Phase 6: [benchmark/results/phase6.json](file:///C:/Users/ACER%20NITRO/.gemini/antigravity/scratch/prose-sentinel/benchmark/results/phase6.json)  
-Ringkasan Perbandingan: [benchmark/results/comparison.json](file:///C:/Users/ACER%20NITRO/.gemini/antigravity/scratch/prose-sentinel/benchmark/results/comparison.json)
+Berkas Data Baseline: [benchmark/results/baseline.json](./benchmark/results/baseline.json)  
+Berkas Data Phase 6: [benchmark/results/phase6.json](./benchmark/results/phase6.json)  
+Ringkasan Perbandingan: [benchmark/results/comparison.json](./benchmark/results/comparison.json)
 
 ---
 

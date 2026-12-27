@@ -85,7 +85,7 @@ Jika plugin disimpan di luar lokasi standar, daftarkan jalurnya di `plugins.json
 {
   "entries": [
     {
-      "path": "C:/Users/ACER NITRO/.gemini/antigravity/scratch/prose-sentinel/antigravity-plugin"
+      "path": "./antigravity-plugin"
     }
   ]
 }
@@ -116,7 +116,7 @@ Secara bawaan plugin yang ditemukan berstatus aktif. Status dapat diatur melalui
 
 ## 6. Contoh Plugin Riil di Sistem Pengguna
 
-Pada mesin pengguna saat ini, terdapat empat plugin nyata yang terpasang di `C:\Users\ACER NITRO\.gemini\config\plugins\`:
+Pada mesin pengguna saat ini, terdapat empat plugin nyata yang terpasang di `%USERPROFILE%\.gemini\config\plugins\`:
 1. **`anti-slop-code`**:
    * Memuat `plugin.json`, `rules/AGENTS.md`, dan skill `skills/anti-slop-code/SKILL.md`.
 2. **`pro-architect`**:
@@ -139,9 +139,9 @@ Pada mesin pengguna saat ini, terdapat empat plugin nyata yang terpasang di `C:\
 ## 8. Sumber Dokumentasi dan Rujukan
 
 Riset ini bersumber langsung dari dokumentasi resmi Antigravity yang tersimpan secara lokal pada sistem:
-* Panduan Kustomisasi Umum: `C:\Users\ACER NITRO\.gemini\antigravity\builtin\skills\agy-customizations\SKILL.md`
-* Spesifikasi Plugin: `C:\Users\ACER NITRO\.gemini\antigravity\builtin\skills\agy-customizations\docs\plugins.md`
-* Spesifikasi MCP Server: `C:\Users\ACER NITRO\.gemini\antigravity\builtin\skills\agy-customizations\docs\mcp_servers.md`
-* Spesifikasi Lifecycle Hooks: `C:\Users\ACER NITRO\.gemini\antigravity\builtin\skills\agy-customizations\docs\hooks.md`
-* Spesifikasi Konfigurasi JSON: `C:\Users\ACER NITRO\.gemini\antigravity\builtin\skills\agy-customizations\docs\json_configs.md`
-* Contoh Nyata Terpasang: `C:\Users\ACER NITRO\.gemini\config\plugins\`
+* Panduan Kustomisasi Umum: `%USERPROFILE%\.gemini\antigravity\builtin\skills\agy-customizations\SKILL.md`
+* Spesifikasi Plugin: `%USERPROFILE%\.gemini\antigravity\builtin\skills\agy-customizations\docs\plugins.md`
+* Spesifikasi MCP Server: `%USERPROFILE%\.gemini\antigravity\builtin\skills\agy-customizations\docs\mcp_servers.md`
+* Spesifikasi Lifecycle Hooks: `%USERPROFILE%\.gemini\antigravity\builtin\skills\agy-customizations\docs\hooks.md`
+* Spesifikasi Konfigurasi JSON: `%USERPROFILE%\.gemini\antigravity\builtin\skills\agy-customizations\docs\json_configs.md`
+* Contoh Nyata Terpasang: `%USERPROFILE%\.gemini\config\plugins\`
